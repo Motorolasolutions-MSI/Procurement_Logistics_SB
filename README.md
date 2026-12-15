@@ -94,3 +94,9 @@ npm run build
 | Gate 2 | Planning | Project plan approval and resource allocation |
 | Gate 3 | Execution | Execution review and progress validation |
 | Gate 4 | Closeout | Project closure and lessons learned |
+
+## Docs
+
+| Doc | When to read it |
+|-----|-----------------|
+| [Ultraplan Guide](docs/ruflo-ultraplan.md) | Advanced production orchestration, hierarchical planning, and scaling |
